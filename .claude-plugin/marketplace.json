@@ -1,12 +1,14 @@
 {
   "name": "edge-skills",
   "description": "Personal coach for messages, hard questions, bad news and meetings.",
-  "owner": { "name": "edge-skills" },
+  "owner": {
+    "name": "edge-skills"
+  },
   "plugins": [
     {
       "name": "edge-coach",
       "source": "./plugins/edge-coach",
-      "description": "Message check: you think first, then see what you missed and the best move."
+      "description": "Type /ce: see the bias at work in a message, meeting or decision, and the best move."
     }
   ]
 }

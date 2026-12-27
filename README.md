@@ -1,16 +1,25 @@
 # Edge skills
 
-One coach for real moments: a message, a hard question, bad news, a deal, a meeting.
-**You think first. The tool answers second.** The goal is the habit, not the tool.
+One coach for real moments: a message, a hard question, bad news, a deal, a meeting, a decision.
+It names the bias at work, shows the words that reveal it, and gives the best move.
+**You guess first. The tool answers second.** The goal is the habit, not the tool.
 
 ## Use it
 
-Say **"message check"** and paste a message, or ask **"which checks today?"**
+| You do | It does |
+|---|---|
+| Type `/ce` and paste a message | Asks your guess, then gives the full answer |
+| Type `/ce quick` and paste a message | Gives the message to send first, then why |
+| Type `/ce` alone | Shows the menu |
+| Just work: write an email, decide, prepare | Does the task, and adds a short **Edge** note if a bias is at work |
+
+If `/ce` is not found, type `/edge-coach:ce`, or say **"consulting edge"**.
 
 | Part | What it is |
 |---|---|
-| [`SKILL.md`](plugins/edge-coach/skills/message-check/SKILL.md) | The coach. Works alone as one file |
-| [`rules.md`](plugins/edge-coach/skills/message-check/references/rules.md) | The 49 rules, sorted by FACE |
+| [`SKILL.md`](plugins/edge-coach/skills/ce/SKILL.md) | The coach. Also works alone |
+| [`biases.md`](plugins/edge-coach/skills/ce/references/biases.md) | 49 ideas: the words that show each one, why it works, the check, the evidence |
+| [`moves.md`](plugins/edge-coach/skills/ce/references/moves.md) | 15 unfair arguments with replies, and ready lines by situation |
 | [`always-on.md`](docs/always-on.md) | A short text that makes an AI offer the check by itself |
 | [`cases.md`](tests/cases.md) | Made-up cases to run after each change |
 
@@ -20,9 +29,11 @@ Say **"message check"** and paste a message, or ask **"which checks today?"**
 |---|---|---|
 | **Claude** (chat, Cowork) | Plugins > Add marketplace > `OWNER/edge-skills`, then install `edge-coach` | Turn on "Sync automatically" |
 | **Claude Code** | `/plugin marketplace add OWNER/edge-skills`, then `/plugin install edge-coach@edge-skills` | Update the marketplace |
-| **Microsoft 365 Copilot** | Plugins > Add > Upload `SKILL.md`. Needs Copilot Premium | Upload again |
-| **ChatGPT** (Business, Enterprise, Edu) | Plugins > Skills > Add > Upload from your computer | Upload again |
-| **ChatGPT** (Free, Plus) | Make a Project, add `SKILL.md` as a file, and write in its instructions: "Follow SKILL.md in every chat." | Replace the file |
+| **Microsoft 365 Copilot** | Plugins > Add > Upload `ce-copilot.zip`. Needs Copilot Premium | Upload again |
+| **ChatGPT** (Business, Enterprise, Edu) | Plugins > Skills > Add > Upload `ce.zip` | Upload again |
+| **ChatGPT** (Free, Plus) | Make a Project, add the three files, and write in its instructions: "Follow SKILL.md in every chat." | Replace the file |
+
+To make the two zip files, run `python tools/build_zips.py`. They land in `dist/`.
 
 `OWNER` is the account that holds this repo. Menus were checked in help pages on 2026-12-27, not tried on a real account.
 
@@ -31,7 +42,7 @@ Say **"message check"** and paste a message, or ask **"which checks today?"**
 ## Change it
 
 1. Collect what helped and what did not.
-2. Change one thing in `SKILL.md`. Keep it under 8,000 characters.
+2. Change one thing in `SKILL.md`. Keep it under 10,000 characters.
 3. Run the cases in `tests/cases.md`, each in a new chat.
 4. Raise `version` in `plugins/edge-coach/.claude-plugin/plugin.json`.
 
