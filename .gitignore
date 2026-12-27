@@ -1,0 +1,6 @@
+# Private notes never go to GitHub
+logs/
+*.log
+.env
+.DS_Store
+dist/
