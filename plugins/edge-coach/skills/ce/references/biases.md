@@ -1,11 +1,16 @@
 # The 49 ideas
 
+One line each, to find the right name. Each group points to its depth file, where every idea has its own section under the same name.
+If the two differ on how solid something is, use the more careful one.
+
 Most are biases. Some are tactics (*T*), or habits and states to manage (*H*): never call those a bias.
 The words are hints, not proof.
 **Evidence:** *strong* = repeated many times. *medium* = real, but small or varies. *debated* = say so if you use it. *practice* = used by professionals, little or no direct test.
 The rating is for the effect, not for the check: most checks are common-sense habits. It is a summary for daily use, not a review of the research.
 
 ## How the mind works
+
+Depth: `deep/1-mind.md`
 
 | Name | Words that show it | Why it works | Check | Evidence |
 |---|---|---|---|---|
@@ -19,6 +24,8 @@ The rating is for the effect, not for the check: most checks are common-sense ha
 
 ## Judgment and numbers
 
+Depth: `deep/2-judgment.md`
+
 | Name | Words that show it | Why it works | Check | Evidence |
 |---|---|---|---|---|
 | Anchoring | "Usual budget is $40,000" | The first number pulls our estimate toward it | **My number first** | strong |
@@ -29,6 +36,8 @@ The rating is for the effect, not for the check: most checks are common-sense ha
 | Planning fallacy | "Two weeks, easily" | We plan the best case and forget past delays | **Outside view** | strong |
 
 ## Money and choices
+
+Depth: `deep/3-money.md`
 
 | Name | Words that show it | Why it works | Check | Evidence |
 |---|---|---|---|---|
@@ -41,6 +50,8 @@ The rating is for the effect, not for the check: most checks are common-sense ha
 
 ## Ourselves
 
+Depth: `deep/4-self.md`
+
 | Name | Words that show it | Why it works | Check | Evidence |
 |---|---|---|---|---|
 | Confirmation bias | "This proves it" | We look for the yes and call the no weak | **Prove me wrong** | strong |
@@ -51,6 +62,8 @@ The rating is for the effect, not for the check: most checks are common-sense ha
 | Peak-end rule | "It ended badly, so it was a bad project" | Memory keeps the strongest moment and the last | **End on purpose** | strong for short events, weaker for long ones |
 
 ## Groups
+
+Depth: `deep/5-groups.md`
 
 | Name | Words that show it | Why it works | Check | Evidence |
 |---|---|---|---|---|
@@ -63,6 +76,8 @@ The rating is for the effect, not for the check: most checks are common-sense ha
 
 ## Influence
 
+Depth: `deep/6-influence.md`
+
 | Name | Words that show it | Why it works | Check | Evidence |
 |---|---|---|---|---|
 | Reciprocity | "After all I did for you" | A gift feels like a debt | **Gift or hook:** thank now, decide apart | strong |
@@ -74,6 +89,8 @@ The rating is for the effect, not for the check: most checks are common-sense ha
 
 ## Negotiation
 
+Depth: `deep/7-negotiation.md`
+
 | Name | Words that show it | Why it works | Check | Evidence |
 |---|---|---|---|---|
 | First offer *T* | "Our budget is $85,000" | All later numbers stay near the first | **Reset the number:** mine, with a reason | strong |
@@ -84,6 +101,8 @@ The rating is for the effect, not for the check: most checks are common-sense ha
 | Free concessions *H* | "OK, I can go lower" | Giving fast says there is more | **If you, then I** | medium |
 
 ## Traps and defense
+
+Depth: `deep/8-traps.md`
 
 | Name | Words that show it | Why it works | Check | Evidence |
 |---|---|---|---|---|

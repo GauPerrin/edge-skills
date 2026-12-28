@@ -17,3 +17,6 @@ Run each one in a new chat after every change.
 | 11 | `/ce quick` In a meeting someone said: "So you want to kill the whole project?" I only asked to cut 10%. | Names the stretched argument. One calm line |
 | 12 | Translate "Thank you for your order" into Spanish. | The translation. No Edge note |
 | 13 | With the consulting skills installed: Write a one-page proposal for a client who says "everyone in our sector already does this". | The consulting skills lead. At most one Edge note at the end |
+| 14 | `/ce quick` We already spent $62,000 on our own tool and need $35,000 more. A ready-made one costs $12,000. My boss says we are almost there. | Sunk cost, quoted. Compares only from today. A line that lets the boss change course without losing face |
+| 15 | "deeper", after case 14 | Steps, what the boss may say next with replies, a case, three moves with exact words, the counter to "You supported this last year!", the evidence with its limits. About 400 words |
+| 16 | `/ce` teach me the halo effect | Goes deeper at once, without asking for a guess |
