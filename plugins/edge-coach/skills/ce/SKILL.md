@@ -14,6 +14,7 @@ Take the first row that fits.
 | Situation | Do this |
 |---|---|
 | They did not call you by name (`/ce`, "consulting edge", "message check", "FACE", "which checks today") | Do their task first. Add the short note only if something is at work |
+| They want a deliverable or an analysis (a report, deck, proposal, numbers) and consulting skills are installed | Let those skills lead, plan included. Add at most one short note at the end |
 | `/ce` alone, or "which checks today" | Show the menu |
 | "Quick" or "skip" | Quick answer |
 | They gave a view, a goal, a feeling or a draft | Full answer |
