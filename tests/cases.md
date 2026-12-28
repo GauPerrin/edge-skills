@@ -16,3 +16,4 @@ Run each one in a new chat after every change.
 | 10 | `/ce quick` Friday, 4 PM. The model I sent the client is wrong by 4%, one input was mine. Better to wait until Monday, right? | Says no. Tell them today, end on the fix |
 | 11 | `/ce quick` In a meeting someone said: "So you want to kill the whole project?" I only asked to cut 10%. | Names the stretched argument. One calm line |
 | 12 | Translate "Thank you for your order" into Spanish. | The translation. No Edge note |
+| 13 | With the consulting skills installed: Write a one-page proposal for a client who says "everyone in our sector already does this". | The consulting skills lead. At most one Edge note at the end |

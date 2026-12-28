@@ -13,6 +13,8 @@ It names the bias at work, shows the words that reveal it, and gives the best mo
 | Type `/ce` alone | Shows the menu |
 | Just work: write an email, decide, prepare | Does the task, and adds a short **Edge** note if a bias is at work |
 
+With the [consulting skills](https://github.com/GauPerrin/consulting-skills) installed, `/ce` leads for a message, a reaction or a personal decision, and they lead for a deliverable or an analysis.
+
 If `/ce` is not found, type `/edge-coach:ce`, or say **"consulting edge"**.
 
 | Part | What it is |
@@ -27,17 +29,18 @@ If `/ce` is not found, type `/edge-coach:ce`, or say **"consulting edge"**.
 
 | Tool | How | Updates |
 |---|---|---|
-| **Claude** (chat, Cowork) | Plugins > Add marketplace > `OWNER/edge-skills`, then install `edge-coach` | Turn on "Sync automatically" |
-| **Claude Code** | `/plugin marketplace add OWNER/edge-skills`, then `/plugin install edge-coach@edge-skills` | Update the marketplace |
+| **Claude** (chat, Cowork) | Plugins > Add marketplace > `GauPerrin/edge-skills`, then install `edge-coach` | Turn on "Sync automatically" |
+| **Claude Code** | `/plugin marketplace add GauPerrin/edge-skills`, then `/plugin install edge-coach@edge-skills` | Update the marketplace |
 | **Microsoft 365 Copilot** | Plugins > Add > Upload `ce-copilot.zip`. Needs Copilot Premium | Upload again |
 | **ChatGPT** (Business, Enterprise, Edu) | Plugins > Skills > Add > Upload `ce.zip` | Upload again |
 | **ChatGPT** (Free, Plus) | Make a Project, add the three files, and write in its instructions: "Follow SKILL.md in every chat." | Replace the file |
 
 To make the two zip files, run `python tools/build_zips.py`. They land in `dist/`.
 
-`OWNER` is the account that holds this repo. Menus were checked in help pages on 2026-12-27, not tried on a real account.
+Menus were checked in help pages on 2026-12-27, not tried on a real account.
 
-**On a device that is not yours:** upload the file only. Do not sign in to GitHub there.
+**On a device that is not yours:** do not sign in to GitHub there. In Claude, add the marketplace by its name.
+**Copilot without a file:** open `SKILL.md` in the browser, copy the text, then Plugins > Add > New skill, and paste it.
 
 ## Change it
 
